@@ -2,6 +2,22 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Git Workflow
+
+After every meaningful unit of work — a new feature, a bug fix, a refactor, a content addition — commit and push immediately so no progress is ever lost.
+
+```bash
+git add -A
+git commit -m "<type>: <short summary>
+
+<optional body explaining what changed and why>"
+git push
+```
+
+Commit types: `feat`, `fix`, `refactor`, `style`, `docs`, `chore`.
+
+Keep commits atomic: one logical change per commit. Never batch unrelated changes together. The commit message subject line should be enough for someone to understand what changed without reading the diff.
+
 ## Running the Games
 
 No build step. Open either file directly in a browser, or serve locally:
